@@ -1,0 +1,8 @@
+[package]
+name = "penghitung-gaji-karyawan"
+version = "0.1.0"
+edition = "2021"
+description = "CLI Rust penghitung gaji karyawan berbahasa Indonesia: gaji pokok, tunjangan, lembur, potongan, dan gaji bersih. Tanpa dependensi."
+license = "MIT"
+
+[dependencies]
